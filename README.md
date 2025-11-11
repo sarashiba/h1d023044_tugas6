@@ -25,8 +25,10 @@ Berikut adalah alur prosesnya:
 6.  **Penampilan Data**: Setelah data diterima oleh *constructor* dan disimpan dalam variabel, kita tinggal memanggil variabel tersebut di dalam *widget* **`Text`** untuk menampilkannya ke layar.
 
 ## screenshot 
-<img width="540" height="1204" alt="image" src="https://github.com/user-attachments/assets/b99eb95b-af93-438a-b7b0-fbd3646ae932" />
-![WhatsApp Image 2025-11-11 at 20 37 28_3e6dc80d](https://github.com/user-attachments/assets/4bc05daa-cc9f-4d05-bb9a-551d3c1f836d)
+<img width="270" height="602" alt="image" src="https://github.com/user-attachments/assets/b99eb95b-af93-438a-b7b0-fbd3646ae932" />
+
+## ss juga
+<img width="270" height="602" alt="image" src="https://github.com/user-attachments/assets/8097b8c9-97e4-4800-81f3-60534d0342c8" />
 
 
 ## demo video
