@@ -1,4 +1,4 @@
-# Proyek Tugas 6 - Perkenalan Flutter (Passing Data)
+# Proyek Tugas 6
 
  aplikasi Flutter sederhana untuk mendemonstrasikan navigasi dan proses pengiriman data (passing data) antar halaman.
 
